@@ -12,7 +12,9 @@ import java.io.IOException;
 public class HelloApplication extends Application {
     @Override
     public void start(Stage stage) throws IOException {
-        FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("ExerciseView.fxml"));
+        com.example.telemedicine_app.Namira.PhysiotherapistDashboardController.loggedInPhysio =
+                new com.example.telemedicine_app.Namira.Physiotherapist("P1", "Dr. Test", "t@mail.com", "Dhaka", "1234", "Female", "01700000000", java.time.LocalDate.of(1995, 1, 1), java.time.LocalDate.now(), true, "LIC-1", "Sports", "BPT", "Clinic", "Bio", "Bangla", 3, 500, false);
+        FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("PhysiotherapistDashboardView.fxml"));
         Scene scene = new Scene(fxmlLoader.load());
         stage.setTitle("Hello!");
         stage.setScene(scene);

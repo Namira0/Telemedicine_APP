@@ -133,7 +133,7 @@ public class ExerciseController
     public void backbuttonOA(ActionEvent actionEvent) {
         try {
             FXMLLoader myFxmlLoader =
-                    new FXMLLoader(HelloApplication.class.getResource("ExerciseDashboard.fxml"));
+                    new FXMLLoader(HelloApplication.class.getResource("PhysiotherapistDashboardView.fxml"));
             Scene nextScene = new Scene(myFxmlLoader.load());
             Stage currentStage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
             currentStage.setScene(nextScene);

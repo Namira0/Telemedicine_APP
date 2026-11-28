@@ -1,5 +1,8 @@
 package com.example.telemedicine_app.Radiologist;
 
+import javafx.scene.control.ComboBox;
+import javafx.scene.control.TextField;
+
 public class AcceptOrDeclineAnImagingRequestController
 {
     @javafx.fxml.FXML

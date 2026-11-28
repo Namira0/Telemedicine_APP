@@ -1,12 +1,12 @@
 package com.example.telemedicine_app.Radiologist;
 
-public class ManageProfileAndChangePassword {
+public class ManageProfileRadioAndChangePassword {
     private String radiologistId;
     private String fullName;
     private String email;
     private String password;
 
-    public ManageProfileAndChangePassword(String radiologistId, String fullName, String email, String password) {
+    public ManageProfileRadioAndChangePassword(String radiologistId, String fullName, String email, String password) {
         this.radiologistId = radiologistId;
         this.fullName = fullName;
         this.email = email;
@@ -47,7 +47,7 @@ public class ManageProfileAndChangePassword {
 
     @Override
     public String toString() {
-        return "ManageProfileAndChangePassword{" +
+        return "ManageProfileRadioAndChangePassword{" +
                 "radiologistId='" + radiologistId + '\'' +
                 ", fullName='" + fullName + '\'' +
                 ", email='" + email + '\'' +

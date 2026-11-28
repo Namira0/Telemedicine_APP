@@ -4,6 +4,6 @@ module com.example.telemedicine_app {
 
 
     opens com.example.telemedicine_app to javafx.fxml;
-    opens com.example.telemedicine_app.Namira to javafx.fxml,java.base;
+    opens com.example.telemedicine_app.Namira to javafx.fxml, javafx.base;
     exports com.example.telemedicine_app;
 }

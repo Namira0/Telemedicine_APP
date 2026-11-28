@@ -9,7 +9,7 @@ public class TherapyRequest implements Serializable {
     private final String physioId;
     private final String doctorId;
     private String therapyType;
-    private String reason;
+    private String requestReason;
     private String affectedBodyArea;
     private String urgency;
     private LocalDate preferredDate;
@@ -24,7 +24,7 @@ public class TherapyRequest implements Serializable {
         this.physioId = physioId;
         this.doctorId = doctorId;
         this.therapyType = therapyType;
-        this.reason = reason;
+        this.requestReason = reason;
         this.affectedBodyArea = affectedBodyArea;
         this.urgency = urgency;
         this.preferredDate = preferredDate;
@@ -46,8 +46,8 @@ public class TherapyRequest implements Serializable {
     public String getTherapyType() {
         return therapyType;
     }
-    public String getReason() {
-        return reason;
+    public String getRequestReason() {
+        return requestReason;
     }
     public String getAffectedBodyArea() {
         return affectedBodyArea;
@@ -67,8 +67,8 @@ public class TherapyRequest implements Serializable {
     public void setTherapyType(String therapyType) {
         this.therapyType = therapyType;
     }
-    public void setReason(String reason) {
-        this.reason = reason;
+    public void setRequestReason(String requestReason) {
+        this.requestReason = requestReason;
     }
     public void setAffectedBodyArea(String affectedBodyArea) {
         this.affectedBodyArea = affectedBodyArea;
@@ -93,7 +93,7 @@ public class TherapyRequest implements Serializable {
                 ", physioId='" + physioId + '\'' +
                 ", doctorId='" + doctorId + '\'' +
                 ", therapyType='" + therapyType + '\'' +
-                ", reason='" + reason + '\'' +
+                ", reason='" + requestReason + '\'' +
                 ", affectedBodyArea='" + affectedBodyArea + '\'' +
                 ", urgency='" + urgency + '\'' +
                 ", preferredDate=" + preferredDate +
