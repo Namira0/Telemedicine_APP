@@ -17,48 +17,24 @@ public class PhysiotherapistDashboardController
 
     @javafx.fxml.FXML
     public void sessionrecordsButtonOA(ActionEvent actionEvent) {
-        try{
-            FXMLLoader myFxmlLoader = new FXMLLoader(HelloApplication.class.getResource("TherapySessionView.fxml"));
-            Scene nextScene = new Scene(myFxmlLoader.load());
-            Stage currentStage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
-            currentStage.setScene(nextScene);
-            currentStage.show();
-        } catch (Exception e){
-            Alert a = new Alert(Alert.AlertType.ERROR);
-            a.setContentText("Could not open the screen");
-            a.showAndWait();
-        }
+        Alert a = new Alert(Alert.AlertType.INFORMATION);
+        a.setContentText("This feature is coming soon.");
+        a.showAndWait();
     }
 
     @javafx.fxml.FXML
     public void therapysessionsButtonOA(ActionEvent actionEvent) {
-        try{
-            FXMLLoader myFxmlLoader = new FXMLLoader(HelloApplication.class.getResource("TherapySessionView.fxml"));
-            Scene nextScene = new Scene(myFxmlLoader.load());
-            Stage currentStage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
-            currentStage.setScene(nextScene);
-            currentStage.show();
-        } catch (Exception e){
-            Alert a = new Alert(Alert.AlertType.ERROR);
-            a.setContentText("Could not open the screen");
-            a.showAndWait();
-        }
+        Alert a = new Alert(Alert.AlertType.INFORMATION);
+        a.setContentText("This feature is coming soon.");
+        a.showAndWait();
 
     }
 
     @javafx.fxml.FXML
     public void appointmentsButtonOA(ActionEvent actionEvent) {
-        try{
-            FXMLLoader myFxmlLoader = new FXMLLoader(HelloApplication.class.getResource("TherapySessionView.fxml"));
-            Scene nextScene = new Scene(myFxmlLoader.load());
-            Stage currentStage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
-            currentStage.setScene(nextScene);
-            currentStage.show();
-        } catch (Exception e){
-            Alert a = new Alert(Alert.AlertType.ERROR);
-            a.setContentText("Could not open the screen");
-            a.showAndWait();
-        }
+        Alert a = new Alert(Alert.AlertType.INFORMATION);
+        a.setContentText("This feature is coming soon.");
+        a.showAndWait();
     }
     @javafx.fxml.FXML
     public void patientmedicalReportButtonOA(ActionEvent actionEvent) {
@@ -106,17 +82,9 @@ public class PhysiotherapistDashboardController
 
     @javafx.fxml.FXML
     public void followUpsButtonOA(ActionEvent actionEvent) {
-        try{
-            FXMLLoader myFxmlLoader = new FXMLLoader(HelloApplication.class.getResource("FollowUpView.fxml"));
-            Scene nextScene = new Scene(myFxmlLoader.load());
-            Stage currentStage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
-            currentStage.setScene(nextScene);
-            currentStage.show();
-        } catch (Exception e){
-            Alert a = new Alert(Alert.AlertType.ERROR);
-            a.setContentText("Could not open the screen");
-            a.showAndWait();
-        }
+        Alert a = new Alert(Alert.AlertType.INFORMATION);
+        a.setContentText("This feature is coming soon.");
+        a.showAndWait();
 
     }
 
@@ -137,17 +105,9 @@ public class PhysiotherapistDashboardController
 
     @javafx.fxml.FXML
     public void treatmentplansButtonOA(ActionEvent actionEvent) {
-        try{
-            FXMLLoader myFxmlLoader = new FXMLLoader(HelloApplication.class.getResource("TreatmentPlanView.fxml"));
-            Scene nextScene = new Scene(myFxmlLoader.load());
-            Stage currentStage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
-            currentStage.setScene(nextScene);
-            currentStage.show();
-        } catch (Exception e){
-            Alert a = new Alert(Alert.AlertType.ERROR);
-            a.setContentText("Could not open the screen");
-            a.showAndWait();
-        }
+        Alert a = new Alert(Alert.AlertType.INFORMATION);
+        a.setContentText("This feature is coming soon.");
+        a.showAndWait();
     }
 
     @javafx.fxml.FXML
