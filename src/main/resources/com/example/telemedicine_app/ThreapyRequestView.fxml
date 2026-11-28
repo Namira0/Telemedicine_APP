@@ -1,14 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="CONTROLLER_NAME"
-            prefHeight="400.0" prefWidth="600.0">
 
+<AnchorPane prefHeight="688.0" prefWidth="924.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.telemedicine_app.Namira.TherapyRequestViewController">
+   <children>
+      <TableView fx:id="therapyRequestTableView" layoutX="79.0" layoutY="438.0" prefHeight="200.0" prefWidth="810.0">
+        <columns>
+          <TableColumn fx:id="requestIdTableColumn" prefWidth="103.9999771118164" text="Request Id" />
+          <TableColumn fx:id="patiendIdTableColumn" prefWidth="100.4000244140625" text="Patient Id" />
+            <TableColumn fx:id="therapyTypeTableColumn" prefWidth="143.199951171875" text="Therapy Type" />
+            <TableColumn fx:id="urgencyTableColumn" prefWidth="143.19998168945312" text="urgency" />
+            <TableColumn fx:id="preferredDateTableColumn" prefWidth="146.79998779296875" text="Preferred Date" />
+            <TableColumn fx:id="statusTableColumn" prefWidth="166.800048828125" text="Status" />
+        </columns>
+      </TableView>
+      <TextField fx:id="requestIdTextField" layoutX="109.0" layoutY="31.0" />
+      <ComboBox fx:id="therapyTypeCB" layoutX="374.0" layoutY="39.0" prefWidth="150.0" />
+      <Button layoutX="621.0" layoutY="233.0" mnemonicParsing="false" onAction="#declineButtonOA" prefHeight="25.0" prefWidth="174.0" text="Decline" />
+      <Label layoutX="38.0" layoutY="35.0" text="Request Id" />
+      <TextField fx:id="patientIdTextField" layoutX="109.0" layoutY="65.0" />
+      <TextField fx:id="physioIdTextField" layoutX="109.0" layoutY="106.0" />
+      <TextField fx:id="doctorIdTextField" layoutX="109.0" layoutY="145.0" />
+      <Label layoutX="41.0" layoutY="69.0" text="Patient Id" />
+      <Label layoutX="42.0" layoutY="110.0" text="Physio Id" />
+      <Label layoutX="41.0" layoutY="149.0" text="Doctor Id" />
+      <Label layoutX="294.0" layoutY="43.0" text="Therapy Type" />
+      <ComboBox fx:id="urgencyCB" layoutX="374.0" layoutY="73.0" prefWidth="150.0" />
+      <ComboBox fx:id="affectedBodyAreaCB" layoutX="374.0" layoutY="106.0" prefWidth="150.0" />
+      <Label layoutX="263.0" layoutY="110.0" text="Affected Body Area" />
+      <Label layoutX="322.0" layoutY="77.0" text="Urgency" />
+      <DatePicker fx:id="prefferedDateDatePicker" layoutX="374.0" layoutY="152.0" />
+      <Label layoutX="276.0" layoutY="149.0" text="Preffered Date" />
+      <TextArea fx:id="requestReasonTextArea" layoutX="680.0" layoutY="22.0" prefHeight="68.0" prefWidth="230.0" />
+      <TextArea fx:id="declineReasonTextArea" layoutX="680.0" layoutY="97.0" prefHeight="68.0" prefWidth="230.0" />
+      <Label layoutX="585.0" layoutY="47.0" text="Request Reason" />
+      <Label layoutX="586.0" layoutY="122.0" text="Decline Reason" />
+      <Button layoutX="400.0" layoutY="233.0" mnemonicParsing="false" onAction="#acceptButtonOA" prefHeight="25.0" prefWidth="168.0" text="Accept" />
+      <Button layoutX="31.0" layoutY="233.0" mnemonicParsing="false" onAction="#backButtonOA" prefHeight="25.0" prefWidth="96.0" text="Back" />
+      <ComboBox fx:id="statusCB" layoutX="211.0" layoutY="298.0" onAction="#statusComboBoxOA" prefWidth="150.0" />
+      <Label layoutX="127.0" layoutY="302.0" text="Filter byStatus" />
+      <Button layoutX="193.0" layoutY="233.0" mnemonicParsing="false" onAction="#addRequestButtonOA" prefHeight="25.0" prefWidth="168.0" text="Add Request" />
+   </children>
 </AnchorPane>
