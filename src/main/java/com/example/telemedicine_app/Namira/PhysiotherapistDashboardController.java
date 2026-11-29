@@ -24,9 +24,17 @@ public class PhysiotherapistDashboardController
 
     @javafx.fxml.FXML
     public void therapysessionsButtonOA(ActionEvent actionEvent) {
-        Alert a = new Alert(Alert.AlertType.INFORMATION);
-        a.setContentText("This feature is coming soon.");
-        a.showAndWait();
+        try{
+            FXMLLoader myFxmlLoader = new FXMLLoader(HelloApplication.class.getResource("TherapySessionView.fxml"));
+            Scene nextScene = new Scene(myFxmlLoader.load());
+            Stage currentStage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
+            currentStage.setScene(nextScene);
+            currentStage.show();
+        } catch (Exception e){
+            Alert a = new Alert(Alert.AlertType.ERROR);
+            a.setContentText("Could not open the screen");
+            a.showAndWait();
+        }
 
     }
 
@@ -105,9 +113,17 @@ public class PhysiotherapistDashboardController
 
     @javafx.fxml.FXML
     public void treatmentplansButtonOA(ActionEvent actionEvent) {
-        Alert a = new Alert(Alert.AlertType.INFORMATION);
-        a.setContentText("This feature is coming soon.");
-        a.showAndWait();
+        try{
+            FXMLLoader myFxmlLoader = new FXMLLoader(HelloApplication.class.getResource("TreatmentPlanView.fxml"));
+            Scene nextScene = new Scene(myFxmlLoader.load());
+            Stage currentStage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
+            currentStage.setScene(nextScene);
+            currentStage.show();
+        } catch (Exception e){
+            Alert a = new Alert(Alert.AlertType.ERROR);
+            a.setContentText("Could not open the screen");
+            a.showAndWait();
+        }
     }
 
     @javafx.fxml.FXML

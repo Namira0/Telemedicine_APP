@@ -1,6 +1,7 @@
 module com.example.telemedicine_app {
     requires javafx.controls;
     requires javafx.fxml;
+    requires javafx.graphics;
 
 
     opens com.example.telemedicine_app to javafx.fxml;

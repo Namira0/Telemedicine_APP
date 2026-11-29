@@ -1,14 +1,82 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="com.example.telemedicine_app.Namira.TherapySessionViewController"
-            prefHeight="400.0" prefWidth="600.0">
 
+<AnchorPane prefHeight="645.0" prefWidth="906.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.telemedicine_app.Namira.TherapySessionViewController">
+   <children>
+      <TextField fx:id="sessionIDTF" layoutX="93.0" layoutY="27.0" />
+      <Label layoutX="26.0" layoutY="30.0" text="sessionID">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="25.0" layoutY="66.0" text="requestID">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="requestIDTF" layoutX="93.0" layoutY="63.0" />
+      <DatePicker fx:id="sessionDateDP" layoutX="93.0" layoutY="95.0" />
+      <Label layoutX="7.0" layoutY="98.0" text="session Date">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="startingTimeCB" layoutX="736.0" layoutY="27.0" prefWidth="150.0" promptText="Starting Time" />
+      <TextArea fx:id="consultationNotesTA" layoutX="412.0" layoutY="18.0" prefHeight="43.0" prefWidth="200.0" />
+      <TextArea fx:id="therapyInstructionsTA" layoutX="412.0" layoutY="64.0" prefHeight="43.0" prefWidth="200.0" />
+      <TextArea fx:id="cancelReasonTA" layoutX="412.0" layoutY="113.0" prefHeight="43.0" prefWidth="200.0" />
+      <Label layoutX="290.0" layoutY="30.0" text="Consultation Note">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="283.0" layoutY="78.0" text="Therapy Instructions">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="319.0" layoutY="125.0" text="Cancel Reason">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="durationInMinCB" layoutX="736.0" layoutY="65.0" prefWidth="150.0" promptText="Duration In Min" />
+      <TextField fx:id="statusTF" layoutX="93.0" layoutY="132.0" />
+      <Label layoutX="46.0" layoutY="135.0" text="Status">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="meetingLinkTF" layoutX="736.0" layoutY="105.0" />
+      <Label layoutX="648.0" layoutY="110.0" text="Meeting Link">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Button layoutX="242.0" layoutY="189.0" mnemonicParsing="false" onAction="#saveButtonOA" prefHeight="25.0" prefWidth="103.0" text="save" />
+      <Button layoutX="560.0" layoutY="189.0" mnemonicParsing="false" onAction="#resheduleButtonOA" prefHeight="25.0" prefWidth="103.0" text="Reschedule" />
+      <Button layoutX="84.0" layoutY="189.0" mnemonicParsing="false" onAction="#backButtonOA" prefHeight="25.0" prefWidth="103.0" text="Back" />
+      <Button layoutX="728.0" layoutY="189.0" mnemonicParsing="false" onAction="#saveNotesButtonOA" prefHeight="25.0" prefWidth="103.0" text="Save Notes" />
+      <TableView fx:id="therapySessionTableView" layoutX="19.0" layoutY="355.0" prefHeight="200.0" prefWidth="836.0">
+        <columns>
+          <TableColumn fx:id="sessionIdTableColumn" prefWidth="138.80002212524414" text="Session ID" />
+          <TableColumn fx:id="requestIdTableColumn" prefWidth="154.79994201660156" text="Request ID" />
+            <TableColumn fx:id="sessionDateTableColumn" prefWidth="157.20001220703125" text="Session Date" />
+            <TableColumn fx:id="startTimeTableColumn" prefWidth="192.0" text="Start Time" />
+            <TableColumn fx:id="statusTableColumn" prefWidth="192.39996337890625" text="Status" />
+        </columns>
+      </TableView>
+      <Button layoutX="401.0" layoutY="189.0" mnemonicParsing="false" onAction="#cancelButtonOA" prefHeight="25.0" prefWidth="103.0" text="Cancel" />
+   </children>
 </AnchorPane>
