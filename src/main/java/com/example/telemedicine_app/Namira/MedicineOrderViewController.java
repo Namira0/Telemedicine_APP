@@ -1,8 +1,13 @@
 package com.example.telemedicine_app.Namira;
 
+import com.example.telemedicine_app.HelloApplication;
 import javafx.event.ActionEvent;
+import javafx.fxml.FXMLLoader;
+import javafx.scene.Node;
+import javafx.scene.Scene;
 import javafx.scene.control.*;
 import javafx.scene.control.cell.PropertyValueFactory;
+import javafx.stage.Stage;
 
 import java.io.*;
 import java.time.LocalDate;
@@ -135,6 +140,19 @@ public class MedicineOrderViewController
 
     @javafx.fxml.FXML
     public void backButtonOA(ActionEvent actionEvent) {
+        try {
+            FXMLLoader myFxmlLoader =
+                    new FXMLLoader(HelloApplication.class.getResource("MedicineSellerDashboardView.fxml"));
+            Scene nextScene = new Scene(myFxmlLoader.load());
+            Stage currentStage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
+            currentStage.setScene(nextScene);
+            currentStage.show();
+        } catch (Exception e) {
+            Alert a = new Alert(Alert.AlertType.ERROR);
+            a.setContentText("There's error, Dashboard could not open");
+            a.showAndWait();
+
+        }
     }
 
     @javafx.fxml.FXML

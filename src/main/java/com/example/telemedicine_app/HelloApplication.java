@@ -16,7 +16,7 @@ public class HelloApplication extends Application {
         MedicineSellerDashboardController.loggedInSeller =
                 new com.example.telemedicine_app.Namira.MedicineSeller("B1","Test seller","n@gmail.com","Dhaka1230","191026","Female","01775028355", java.time.LocalDate.of(2003,7,1), java.time.LocalDate.now(), true, "BTS-19", "LAZFARMA", "UTTARA",9, 9);
 
-        FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("PhysiotherapistDashboardView.fxml"));
+        FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("MedicineSellerDashboardView.fxml"));
         Scene scene = new Scene(fxmlLoader.load());
         stage.setTitle("Hello!");
         stage.setScene(scene);
