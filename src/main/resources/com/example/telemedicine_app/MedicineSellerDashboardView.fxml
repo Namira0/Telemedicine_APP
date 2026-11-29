@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="620.0" prefWidth="500.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.telemedicine_app.Namira.MedicineSellerDashboardController">
+   <children>
+      <Label layoutX="101.0" layoutY="25.0" prefHeight="74.0" prefWidth="298.0" text="Medicine Seller Dashboard" textFill="#551e55">
+         <font>
+            <Font name="Times New Roman Bold" size="24.0" />
+         </font>
+      </Label>
+      <VBox alignment="CENTER" layoutX="100.0" layoutY="109.0" prefHeight="339.0" prefWidth="300.0">
+         <children>
+            <Button layoutX="90.0" layoutY="54.0" mnemonicParsing="false" onAction="#profileButtonOA" prefHeight="25.0" prefWidth="280.0" text=" My Pofile" textFill="#551e55" />
+            <Button layoutX="90.0" layoutY="54.0" mnemonicParsing="false" onAction="#prepareOrdersButtonOA" prefHeight="25.0" prefWidth="280.0" text="Verify Prescription and Prepare Order" textFill="#551e55" />
+            <Button layoutX="10.0" layoutY="35.0" mnemonicParsing="false" onAction="#checkAvailabiltyButtonOA" prefHeight="25.0" prefWidth="280.0" text="Check Availability" textFill="#551e55" />
+            <Button layoutX="20.0" layoutY="217.0" mnemonicParsing="false" onAction="#processOrderButtonOA" prefHeight="25.0" prefWidth="280.0" text="Process Orders" textFill="#551e55" />
+            <Button layoutX="20.0" layoutY="230.0" mnemonicParsing="false" onAction="#manageInventoryButtonOA" prefHeight="25.0" prefWidth="280.0" text="Manage Inventory" textFill="#551e55" />
+            <Button layoutX="20.0" layoutY="242.0" mnemonicParsing="false" onAction="#trackDeliveryButtonOA" prefHeight="25.0" prefWidth="280.0" text="Track Delivery" textFill="#551e55" />
+            <Button layoutX="20.0" layoutY="255.0" mnemonicParsing="false" onAction="#returnAndRefundsButtonOA" prefHeight="25.0" prefWidth="280.0" text="Returns and Refunds" textFill="#551e55" />
+            <Button layoutX="20.0" layoutY="268.0" mnemonicParsing="false" onAction="#pricesAndOffersButtonOA" prefHeight="25.0" prefWidth="280.0" text="Prices and Offers" textFill="#551e55" />
+            <Button layoutX="20.0" layoutY="280.0" mnemonicParsing="false" onAction="#salesReportsButtonOA" prefHeight="25.0" prefWidth="280.0" text="Sales Reports" textFill="#551e55" />
+            <Button layoutX="20.0" layoutY="293.0" mnemonicParsing="false" onAction="#logOutButtonOA" prefHeight="25.0" prefWidth="280.0" text="Logout" textFill="#551e55" />
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>
