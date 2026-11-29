@@ -1,14 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="com.example.telemedicine_app.Namira.MedicineViewController"
-            prefHeight="400.0" prefWidth="600.0">
 
+<AnchorPane prefHeight="685.0" prefWidth="917.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.telemedicine_app.Namira.MedicineViewController">
+   <children>
+      <TextField fx:id="medicineIDTextField" layoutX="131.0" layoutY="36.0" />
+      <Label layoutX="58.0" layoutY="40.0" text="medicineID" />
+      <TableView fx:id="medicineTableView" layoutX="34.0" layoutY="461.0" prefHeight="200.0" prefWidth="868.0">
+        <columns>
+          <TableColumn fx:id="medicineIDTableColumn" prefWidth="144.39998626708984" text="Medicine Id" />
+          <TableColumn fx:id="brandNameTableColumn" minWidth="0.0" prefWidth="158.4000244140625" text="Brand Name" />
+            <TableColumn fx:id="unitPriceTableColumn" minWidth="0.0" prefWidth="131.5999755859375" text="Unit Price" />
+            <TableColumn fx:id="stockQuantityTableColumn" minWidth="0.0" prefWidth="145.60006713867188" text="Stock Quantity" />
+            <TableColumn fx:id="expiryDateTableColumn" minWidth="0.0" prefWidth="142.4000244140625" text="Expiry Date" />
+            <TableColumn fx:id="discountPercentageTableColumn" minWidth="0.0" prefWidth="143.199951171875" text="Discount Percentage" />
+        </columns>
+      </TableView>
+      <DatePicker fx:id="expiryDateDatePicker" layoutX="390.0" layoutY="36.0" />
+      <Label layoutX="58.0" layoutY="81.0" text="sellerID" />
+      <Label layoutX="46.0" layoutY="117.0" text="brandName" />
+      <Label layoutX="46.0" layoutY="154.0" text="genricName" />
+      <Label layoutX="42.0" layoutY="188.0" text="manufacturer" />
+      <Label layoutX="329.0" layoutY="81.0" text="Strength" />
+      <Label layoutX="65.0" layoutY="227.0" text="unitPrice" />
+      <Label layoutX="292.0" layoutY="154.0" text="discountPercent" />
+      <Label layoutX="297.0" layoutY="188.0" text="StockQuantity" />
+      <TextField fx:id="sellerIDTextField" layoutX="131.0" layoutY="77.0" />
+      <Label layoutX="324.0" layoutY="40.0" text="expiryDate" />
+      <TextField fx:id="brandNameTextField" layoutX="131.0" layoutY="113.0" />
+      <TextField fx:id="genricNameTextField" layoutX="131.0" layoutY="150.0" />
+      <TextField fx:id="manufacturerTextField" layoutX="131.0" layoutY="184.0" />
+      <TextField fx:id="strengthTextField" layoutX="390.0" layoutY="77.0" />
+      <TextField fx:id="unitPriceTextField" layoutX="131.0" layoutY="223.0" />
+      <Label layoutX="312.0" layoutY="117.0" text="reorderLevel" />
+      <TextField fx:id="reorderLevelTextField" layoutX="390.0" layoutY="113.0" />
+      <TextField fx:id="discountPercentTextField" layoutX="390.0" layoutY="150.0" />
+      <TextField fx:id="stockQuantityTextField" layoutX="390.0" layoutY="184.0" />
+      <CheckBox fx:id="prescriptionRequireCheckBox" layoutX="394.0" layoutY="227.0" mnemonicParsing="false" text="Prescription Require" />
+      <Button layoutX="319.0" layoutY="288.0" mnemonicParsing="false" onAction="#addButtonOA" prefHeight="25.0" prefWidth="149.0" text="ADD" />
+      <Button layoutX="118.0" layoutY="288.0" mnemonicParsing="false" onAction="#backButtonOA" prefHeight="25.0" prefWidth="149.0" text="Back" />
+      <Button layoutX="514.0" layoutY="288.0" mnemonicParsing="false" onAction="#updateButtonOA" prefHeight="25.0" prefWidth="149.0" text="Update" />
+      <Button layoutX="703.0" layoutY="288.0" mnemonicParsing="false" onAction="#deleteButtonOA" prefHeight="25.0" prefWidth="149.0" text="Delete" />
+   </children>
 </AnchorPane>
