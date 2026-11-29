@@ -1,14 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="com.example.telemedicine_app.Namira.MedicineOrderController"
-            prefHeight="400.0" prefWidth="600.0">
 
+<AnchorPane prefHeight="646.0" prefWidth="904.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.telemedicine_app.Namira.MedicineOrderViewController">
+   <children>
+      <TextField fx:id="orderIDTextField" layoutX="103.0" layoutY="22.0" />
+      <Label layoutX="46.0" layoutY="26.0" prefHeight="17.0" prefWidth="49.0" text="orderID" />
+      <Label layoutX="46.0" layoutY="55.0" text="patientID" />
+      <Label layoutX="51.0" layoutY="86.0" text="sellerID" />
+      <Label layoutX="20.0" layoutY="115.0" text="prescriptionID" />
+      <Label layoutX="284.0" layoutY="98.0" text="deliveryAddress" />
+      <Label layoutX="36.0" layoutY="144.0" prefHeight="17.0" prefWidth="60.0" text="totalPrice" />
+      <Label layoutX="284.0" layoutY="26.0" prefHeight="17.0" prefWidth="121.0" text="rejectionReason" />
+      <Label layoutX="260.0" layoutY="144.0" text="deliveryPersonName" />
+      <Label layoutX="259.0" layoutY="177.0" text="deliveryPersonPhone" />
+      <TextField fx:id="patientIDTextField" layoutX="103.0" layoutY="51.0" />
+      <TextField fx:id="selelrIDTextField" layoutX="103.0" layoutY="82.0" />
+      <TextField fx:id="prescriptionIDTextField" layoutX="103.0" layoutY="111.0" />
+      <TextArea fx:id="rejectionReasonTextArea" layoutX="377.0" layoutY="15.0" prefHeight="56.0" prefWidth="233.0" />
+      <ComboBox fx:id="statusComboBox" layoutX="103.0" layoutY="173.0" prefWidth="150.0" promptText="Status" />
+      <TextField fx:id="deliveryPersonNameTextField" layoutX="377.0" layoutY="140.0" />
+      <TextField fx:id="totalPriceTextField" layoutX="103.0" layoutY="140.0" />
+      <TextField fx:id="deliveryPersonPhoneTextField" layoutX="377.0" layoutY="173.0" />
+      <TextArea fx:id="deliveryAddressTextArea" layoutX="377.0" layoutY="75.0" prefHeight="56.0" prefWidth="233.0" />
+      <Button layoutX="178.0" layoutY="217.0" mnemonicParsing="false" onAction="#acceptButtonOA" prefHeight="25.0" prefWidth="121.0" text="Accept" />
+      <TableView fx:id="medicineOrderTableView" layoutX="70.0" layoutY="380.0" prefHeight="200.0" prefWidth="788.0">
+        <columns>
+          <TableColumn fx:id="orderIDTableColumn" prefWidth="122.79999542236328" text="orderID" />
+          <TableColumn fx:id="patientIDTableColumn" prefWidth="149.60000610351562" text="patientID" />
+            <TableColumn fx:id="orderDateTableColumn" prefWidth="167.60000610351562" text="orderDate" />
+            <TableColumn fx:id="totalPriceTableColumn" prefWidth="173.99993896484375" text="totalPrice" />
+            <TableColumn fx:id="statusTableColumn" prefWidth="173.99993896484375" text="Status" />
+        </columns>
+      </TableView>
+      <Button layoutX="34.0" layoutY="217.0" mnemonicParsing="false" onAction="#backButtonOA" prefHeight="25.0" prefWidth="121.0" text="Back" />
+      <Button layoutX="309.0" layoutY="217.0" mnemonicParsing="false" onAction="#rejectButtonOA" prefHeight="25.0" prefWidth="121.0" text="Reject" />
+      <Button layoutX="439.0" layoutY="216.0" mnemonicParsing="false" onAction="#assignDeliveryButtonOA" prefHeight="25.0" prefWidth="121.0" text="Assign Delivery" />
+      <Button layoutX="569.0" layoutY="217.0" mnemonicParsing="false" onAction="#updateStatusButtonOA" prefHeight="25.0" prefWidth="121.0" text="Update Status" />
+   </children>
 </AnchorPane>
