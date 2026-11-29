@@ -10,14 +10,13 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
 <AnchorPane prefHeight="730.0" prefWidth="934.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.telemedicine_app.Namira.TreatmentPlanViewController">
    <children>
       <TextArea fx:id="diagnosisTA" layoutX="411.0" layoutY="22.0" prefHeight="43.0" prefWidth="200.0" />
       <TextField fx:id="planIDTF" layoutX="147.0" layoutY="23.0" />
       <Label layoutX="106.0" layoutY="35.0" text="PlanID" />
       <DatePicker fx:id="startDateDP" layoutX="147.0" layoutY="214.0" />
-      <TableView layoutX="76.0" layoutY="483.0" prefHeight="200.0" prefWidth="778.0">
+      <TableView fx:id="TreatmentPlanTableView" layoutX="76.0" layoutY="483.0" prefHeight="200.0" prefWidth="778.0">
         <columns>
           <TableColumn fx:id="planIdTableColumn" prefWidth="83.19998931884766" text="Plan ID" />
           <TableColumn fx:id="patientIdTableColumn" prefWidth="92.79998779296875" text="Patient ID" />
